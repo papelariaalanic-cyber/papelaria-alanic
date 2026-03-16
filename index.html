@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Papelaria ALANIC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<img src="logo.png" width="60">
+<h1>Papelaria ALANIC</h1>
+</div>
+
+<nav>
+<a href="#inicio">Início</a>
+<a href="#servicos">Serviços</a>
+<a href="#sobre">Sobre</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<section id="inicio" class="hero">
+<h2>Bem-vindo à Papelaria ALANIC</h2>
+<p>Qualidade • Prestígio • Confiança</p>
+</section>
+
+<section id="servicos">
+
+<h2>Nossos Serviços</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Serviços de Informática</h3>
+<p>Instalação de programas e assistência informática.</p>
+</div>
+
+<div class="card">
+<h3>Tratamento de Texto</h3>
+<p>Digitamos e editamos documentos.</p>
+</div>
+
+<div class="card">
+<h3>Estamparia</h3>
+<p>Estampamos camisolas, chapéus e estojos.</p>
+</div>
+
+<div class="card">
+<h3>Pesquisas Escolares</h3>
+<p>Fazemos pesquisas para estudantes.</p>
+</div>
+
+<div class="card">
+<h3>Instalação de Office</h3>
+<p>Instalamos programas Microsoft Office.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="sobre">
+
+<h2>Sobre Nós</h2>
+
+<p>
+A Papelaria ALANIC está localizada no Bairro Bissaque,
+ao lado da mesquita, na Guiné-Bissau.
+Oferecemos serviços de informática, tratamento de texto,
+estamparia e apoio escolar com qualidade e confiança.
+</p>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<p>📍 Bairro Bissaque – Guiné-Bissau</p>
+<p>📧 papelariaalanic@gmail.com</p>
+<p>📱 +245 95 504 77 63</p>
+
+</section>
+
+<a href="https://wa.me/245955047763" class="whatsapp">WhatsApp</a>
+
+<footer>
+<p>© 2026 Papelaria ALANIC</p>
+</footer>
+
+</body>
+</html>
+style.css
+body{
+margin:0;
+font-family:Arial;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#002f6c;
+color:white;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+height:500px;
+background-image:url("loja.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-shadow:2px 2px 5px black;
+}
+
+section{
+padding:60px;
+text-align:center;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+footer{
+background:#002f6c;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+}
+logo.png
+loja.jpg
